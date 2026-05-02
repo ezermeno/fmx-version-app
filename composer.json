@@ -1,0 +1,41 @@
+{
+  "name": "ezermeno/fmx-version-app",
+  "description": "Expose Laravel application version based on build-time Git commit (runtime-safe and config-cache friendly).",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+	"laravel",
+	"version",
+	"git",
+	"commit",
+	"ci-cd",
+	"build"
+  ],
+  "authors": [
+	{
+	 "name": "Enrique Zermeño",
+	 "email": "jerryhenry75@gmail.com"
+	}
+  ],
+  "require": {
+	"php": "^8.1",
+	"illuminate/support": "^10.0|^11.0|^12.0"
+  },
+  "autoload": {
+	"psr-4": {
+	  "Ezermeno\\FmxVersionApp\\": "src/"
+	}
+  },
+  "extra": {
+	"laravel": {
+	  "providers": [
+		"Ezermeno\\FmxVersionApp\\FmxVersionAppServiceProvider"
+	  ],
+	  "aliases": {
+		"FmxVersionApp": "Ezermeno\\FmxVersionApp\\Facades\\FmxVersionApp"
+	  }
+	}
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
